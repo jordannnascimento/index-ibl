@@ -111,7 +111,7 @@
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
     panel.querySelectorAll('a').forEach(a => a.addEventListener('click', close));
-    window.addEventListener('resize', () => { if (innerWidth > 1100) close(); });
+    window.addEventListener('resize', () => { if (innerWidth > 1240) close(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
   }
 
